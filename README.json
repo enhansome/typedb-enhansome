@@ -19,7 +19,7 @@
             "open_issues": 161,
             "owner": "RasaHQ",
             "repo": "rasa",
-            "stars": 21402,
+            "stars": 21403,
             "topics": [
               "bot",
               "bot-framework",
@@ -277,7 +277,7 @@
             "id": 1085407082,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T12:23:57Z",
+            "last_commit": "2026-11-30T14:01:45Z",
             "open_issues": 11,
             "owner": "ds1sqe",
             "repo": "type-bridge",
@@ -382,7 +382,7 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:47:47Z",
-            "open_issues": 80,
+            "open_issues": 81,
             "owner": "typedb",
             "repo": "typedb-driver",
             "stars": 70,
@@ -518,7 +518,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:13:54.742Z",
+    "last_updated": "2026-12-01T18:49:10.408Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome TypeDB frameworks libraries, software and resources.",
